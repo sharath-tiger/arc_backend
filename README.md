@@ -16,7 +16,7 @@
 
 ## Running the application
 ```sh
-fatapi dev app/main.py
+fastapi dev app/main.py
 ```
 
 ## Formatting and Linting
